@@ -1,0 +1,10 @@
+value_tier,purchase_history_tier,total_customers,avg_spend,avg_frequency,avg_rating,discount_pct,satisfaction_pct
+High,High,428,87.71,2.95,3.81,43.5,45.3
+High,Low,438,87.02,2.89,3.74,40.6,41.1
+High,Medium,431,86.99,3.00,3.77,42.7,43.6
+Medium,High,444,59.4,3.02,3.78,43.7,43.5
+Medium,Medium,511,59.21,2.98,3.73,42.5,40.9
+Medium,Low,401,58.83,3.00,3.73,43.1,38.9
+Low,High,417,32.25,2.95,3.71,47.0,39.6
+Low,Low,410,31.8,2.95,3.76,40.2,43.4
+Low,Medium,420,31.49,2.98,3.73,43.8,40.7

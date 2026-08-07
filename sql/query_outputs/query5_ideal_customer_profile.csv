@@ -1,0 +1,11 @@
+avg_age,gender,avg_spend,avg_purchase_history,avg_frequency,avg_rating,subscription_status,payment_method,total_customers,truly_loyal_pct
+42.0,Male,91.16,42.3,2.92,3.96,Yes,"Debit Card",25,0.0
+47.6,Male,90.08,43.1,2.92,3.88,No,"Bank Transfer",24,33.3
+47.8,Male,89.86,42.7,2.68,3.99,No,PayPal,28,17.9
+42.7,Female,89.52,42.5,2.83,3.65,No,"Debit Card",23,34.8
+42.7,Male,89.08,43.0,2.88,3.81,Yes,PayPal,24,0.0
+43.3,Female,89.04,42.7,3.29,3.68,No,PayPal,24,50.0
+48.5,Male,88.3,43.2,3.13,3.87,No,"Credit Card",40,27.5
+47.5,Male,88.29,41.6,2.58,3.99,Yes,Cash,24,0.0
+47.7,Male,88.29,39.6,3.29,3.41,Yes,"Bank Transfer",14,0.0
+46.9,Male,87.08,42.9,3.00,3.6,No,"Debit Card",26,34.6
