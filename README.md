@@ -4,6 +4,20 @@ A complete customer intelligence project for a direct-to-consumer fashion brand.
 
 ---
 
+## What to Review First
+
+For a quick hiring review, start here:
+
+| Artifact | Why It Matters |
+|---|---|
+| [`deliverables/summary.pdf`](deliverables/summary.pdf) | Executive summary of the business problem, findings, and recommendation |
+| [`deliverables/retention_playbook.pdf`](deliverables/retention_playbook.pdf) | Full retention strategy with rollout plan, metrics, and trade-offs |
+| [`sql/schema_and_queries.sql`](sql/schema_and_queries.sql) | SQL segmentation logic and business analysis queries |
+| [`python/eda_and_feature_engineering.ipynb`](python/eda_and_feature_engineering.ipynb) | Data cleaning, EDA, and engineered loyalty features |
+| [`powerbi/founder_dashboard.pdf`](powerbi/founder_dashboard.pdf) | Static preview of the Power BI dashboard |
+
+---
+
 ## The Business Question
 
 > Is the brand successfully building a loyal customer base, or is it reliant on continuous promotional activity?
@@ -21,6 +35,7 @@ Decoding-Customer-Value-using-SQL-Driven-Retention-Strategy/
 ├── python/       → cleaning, EDA, feature engineering
 ├── sql/          → 5 segmentation queries + outputs
 ├── powerbi/      → 4-panel founder dashboard
+├── problemstatement/ → original case prompt and dataset copy
 └── deliverables/ → retention playbook + executive summary
 ```
 
@@ -119,9 +134,10 @@ Full reasoning, trigger conditions, rollout details, and trade-offs are in [`del
 ```bash
 # 1. Clone the repo
 git clone https://github.com/Arpitgupta07/Decoding-Customer-Value-using-SQL-Driven-Retention-Strategy.git
+cd Decoding-Customer-Value-using-SQL-Driven-Retention-Strategy
 
 # 2. Install Python dependencies
-pip install pandas numpy matplotlib seaborn jupyter
+pip install -r requirements.txt
 
 # 3. Run the notebook
 jupyter notebook python/eda_and_feature_engineering.ipynb
@@ -130,6 +146,8 @@ jupyter notebook python/eda_and_feature_engineering.ipynb
 
 # 5. Open powerbi/founder_dashboard.pbix in Power BI Desktop
 ```
+
+The SQL outputs used for the analysis are also saved in [`sql/query_outputs`](sql/query_outputs), so reviewers can inspect the results without rerunning MySQL.
 
 ---
 
@@ -141,4 +159,4 @@ Project brief by the Consulting & Analytics Club, IIT Guwahati.
 
 ## Author
 
-** SUMIT JAIN **— IIT Kanpur
+**Arpit Gupta**
